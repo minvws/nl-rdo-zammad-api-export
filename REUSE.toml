@@ -1,0 +1,7 @@
+version = 1
+
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "Ministerie van Volksgezondheid, Welzijn en Sport"
+SPDX-License-Identifier = "EUPL-1.2"
