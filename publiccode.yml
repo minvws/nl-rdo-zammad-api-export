@@ -1,0 +1,53 @@
+publiccodeYmlVersion: "0.8"
+name: Zammad Ticket Export
+url: https://github.com/minvws/nl-rdo-zammad-api-export
+softwareType: standalone/other
+developmentStatus: stable
+
+organisation:
+  uri: https://github.com/minvws
+  name: Ministerie van Volksgezondheid, Welzijn en Sport
+
+platforms:
+  - linux
+
+categories:
+  - help-desk
+  - document-management
+
+description:
+  en:
+    localisedName: Zammad Ticket Export
+    shortDescription: >-
+      Command-line tool that exports tickets from Zammad to HTML files for
+      archiving.
+    longDescription: |
+      Zammad Ticket Export is a command-line tool that exports tickets from
+      Zammad to HTML. Each ticket gets its own HTML file, and index pages are
+      generated for the export.
+
+      The export can be limited to specific groups, can exclude groups, can be
+      filtered with a search query and can export a deterministic percentage of
+      the tickets. It connects to the Zammad API with a personal access token.
+
+      It is not intended as a backup or restore solution, only for archiving
+      tickets.
+    features:
+      - Export of Zammad tickets to HTML, one file per ticket
+      - Filtering by group, excluded groups and search query
+      - Deterministic export of a percentage of tickets
+      - Configuration through a .env file
+
+legal:
+  license: EUPL-1.2
+  mainCopyrightOwner: Ministerie van Volksgezondheid, Welzijn en Sport
+
+maintenance:
+  type: internal
+  contacts:
+    - name: Ministerie van Volksgezondheid, Welzijn en Sport
+
+localisation:
+  localisationReady: false
+  availableLanguages:
+    - en
